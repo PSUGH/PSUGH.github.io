@@ -28,6 +28,11 @@
   - Added dedicated Section 6 to validate `linkedinUrl` in `current-meeting.json`.
 - Added [`STRATEGY.md`](file:///home/marco/Projects/PSUGH.github.io/STRATEGY.md) outlining actionable growth and visibility measures across 5 pillars (calendar integration, content SEO, LinkedIn & social multipliers, community aggregators, and speaker outreach).
 
+### Changed
+- Updated sponsor and resource links to `netz-weise-it.training` in [`index.html`](file:///home/marco/Projects/PSUGH.github.io/index.html) and [`ressourcen/index.html`](file:///home/marco/Projects/PSUGH.github.io/ressourcen/index.html):
+  - Switched homepage sponsor link from `www.netz-weise-it.training` to canonical apex `https://netz-weise-it.training/` (`Netz-Weise IT-Training Hannover`).
+  - Added direct learning-path and seminar links (`/powershell-schulung-in-hannover/`, `/kategorien/infrastruktur-server/windows-server/windows-powershell/`, `/active-directory-security-bootcamp/`) in the resources sections while preserving existing PDF cheat sheets.
+
 ### Fixed
 - Fixed Lighthouse "Properly size images" and aspect ratio audit warning for `img/psugh-logo.webp`:
   - Regenerated high-resolution WebP logo (`988×120px`, 2x Retina) from the original vector master, replacing the pixelated `200×24px` thumbnail.
